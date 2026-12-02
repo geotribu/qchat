@@ -16,8 +16,9 @@ QChat supports Discord-style slash commands. Type a command starting with `/` in
 | `/8ball` | Ask the magic 8-ball a question | `/8ball Will it rain?` |
 | `/dizz` | QGIS is dancing | `/dizz Open the door to the dancefloor` |
 | `/flick` | QGIS is flicking the wrist | `/flick Look at the flick of QGIS !` |
-| `/wizz` | QGIS app shakes like MSN effect | `/wizz kikou` |
 | `/vortex` | QGIS is in a vortex | `/vortex Welcome to the vortex !` |
+| `/looping` | QGIS turns around like it's on a loop | `/looping Eagle of the road !` |
+| `/wizz` | QGIS app shakes like MSN effect | `/wizz kikou` |
 | `/grid` | Create a square grid | `/grid 12` |
 | `/geotrigpt` | Interact with GeotriGPT, the AI agent powered by Geotribu(c) | `/geotrigpt` |
 | `/jeanclaude` | Warn that you run out of GenAI tokens | `/jeanclaude` |
@@ -94,13 +95,17 @@ Make your QGIS shake for 3 seconds.
 
 Woohoo ! QGIS is flicking the wrist for 3 seconds !
 
-### /wizz
-
-Back to 2003 and MSN messenger effects !
-
 ### /vortex
 
 QGIS zooms in and out like it's in a vortex.
+
+### /looping
+
+QGIS turns around like it's on a loop.
+
+### /wizz
+
+Back to 2003 and MSN messenger effects !
 
 ### /grid
 
