@@ -18,10 +18,16 @@ The required third-party dependencies should be packaged with QGIS on Windows. S
 
 ### Linux
 
-Open a terminal and run the following command:
+Open a terminal and run the following command if you are using QGIS 3:
 
 ```sh
 sudo apt install python3-pyqt5.qtwebsockets
+```
+
+Or if you are using QGIS 4:
+
+```sh
+sudo apt install python3-pyqt6.qtwebsockets
 ```
 
 Then restart QGIS, you should be able to use QChat.
