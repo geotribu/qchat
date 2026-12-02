@@ -5,7 +5,14 @@ import tempfile
 from pathlib import Path
 from typing import Optional, Union
 
-from processing.modeler.ModelerUtils import ModelerUtils
+try:
+    # TODO to be removed when QGIS 4 will be the minimum version allowed
+    # Before QGIS 4.4
+    # PR https://github.com/qgis/QGIS/pull/67483
+    from processing.modeler.ModelerUtils import ModelerUtils as QgsProcessingUtils
+except ImportError:
+    from qgis.core import QgsProcessingUtils
+
 from processing.script import ScriptUtils
 from qgis.core import (
     Qgis,
@@ -601,7 +608,7 @@ class QChatModelTreeWidgetItem(QChatTreeWidgetItem):
 
         # check that there is at least one model directory to copy the file into,
         # otherwise the model won't be loaded in the registry and thus not usable
-        if len(ModelerUtils.modelsFolders()) == 0:
+        if len(QgsProcessingUtils.modelsFolders()) == 0:
             PlgLogger().log(
                 message=f"Error while loading model '{self.message.model_name}': no model directory found. Please set a model directory in Processing options.",
                 log_level=Qgis.MessageLevel.Critical,
@@ -609,7 +616,7 @@ class QChatModelTreeWidgetItem(QChatTreeWidgetItem):
             return
 
         model_dest_path = (
-            Path(ModelerUtils.modelsFolders()[0]) / "qchat" / temp_file_path.name
+            Path(QgsProcessingUtils.modelsFolders()[0]) / "qchat" / temp_file_path.name
         )
         model_dest_path.parent.mkdir(parents=True, exist_ok=True)
 
