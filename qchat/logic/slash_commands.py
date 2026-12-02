@@ -16,6 +16,7 @@ from qchat.gui.effects import (
     flick_of_the_wrist,
     geotrigpt,
     jeanclaude,
+    looping,
     vortex,
     wizz,
 )
@@ -70,6 +71,8 @@ class SlashCommandHandler:
         "8ball": "Ask the magic 8-ball",
         "dizz": "Let QGIS shake",
         "flick": "Look at QGIS flicking the wrist",
+        "vortex": "Make QGIS spin like a vortex",
+        "looping": "Make QGIS turn around like it's on a loop",
         "wizz": "Make the entire QGIS application shake like MSN effect",
         "grid": "Generate a grid layer on the current extent",
         "geotrigpt": "Interact with the GeoTribu AI assistant",
@@ -89,8 +92,9 @@ class SlashCommandHandler:
             "8ball": self.cmd_8ball,
             "dizz": self.cmd_dizz,
             "flick": self.cmd_flick,
-            "wizz": self.cmd_wizz,
             "vortex": self.cmd_vortex,
+            "looping": self.cmd_looping,
+            "wizz": self.cmd_wizz,
             "grid": self.cmd_grid,
             "geotrigpt": self.cmd_geotrigpt,
             "jeanclaude": self.cmd_jeanclaude,
@@ -274,19 +278,6 @@ class SlashCommandHandler:
             success=True, local_action=lambda: ("show_message_bar", args)
         )
 
-    def cmd_wizz(self, args: str) -> SlashCommandResult:
-        """Wizz command, makes the entire QGIS application shake like MSN effect.
-
-        :param args: optional message displayed in message bar
-        :return: SlashCommandResult
-        """
-
-        wizz()
-
-        return SlashCommandResult(
-            success=True, local_action=lambda: ("show_message_bar", args)
-        )
-
     def cmd_vortex(self, args: str) -> SlashCommandResult:
         """Vortex command, makes QGIS spin like a vortex.
 
@@ -295,6 +286,32 @@ class SlashCommandHandler:
         """
 
         vortex()
+
+        return SlashCommandResult(
+            success=True, local_action=lambda: ("show_message_bar", args)
+        )
+
+    def cmd_looping(self, args: str) -> SlashCommandResult:
+        """Looping command, makes QGIS turn around like it's on a loop.
+
+        :param args: optional message displayed in message bar
+        :return: SlashCommandResult
+        """
+
+        looping()
+
+        return SlashCommandResult(
+            success=True, local_action=lambda: ("show_message_bar", args)
+        )
+
+    def cmd_wizz(self, args: str) -> SlashCommandResult:
+        """Wizz command, makes the entire QGIS application shake like MSN effect.
+
+        :param args: optional message displayed in message bar
+        :return: SlashCommandResult
+        """
+
+        wizz()
 
         return SlashCommandResult(
             success=True, local_action=lambda: ("show_message_bar", args)
