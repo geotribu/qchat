@@ -2,6 +2,28 @@
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## 1.8.3 - 2026-11-03
+
+## What's Changed
+
+### Features and enhancements 🎉
+
+* build(deps): update myst-parser requirement from >=5.1.0 to >=5.2.0 in /requirements by @dependabot[bot] in https://github.com/geotribu/qchat/pull/124
+* build(deps-dev): update flake8-isort requirement from >=7.0.0 to >=7.1.0 in /requirements by @dependabot[bot] in https://github.com/geotribu/qchat/pull/125
+* build(deps): update qgis-plugin-ci requirement from <3,>=2.11.0 to >=2.11.1,<3 in /requirements by @dependabot[bot] in https://github.com/geotribu/qchat/pull/126
+* build(deps-dev): update flake8-builtins requirement from >=3.1.0 to >=3.2.0 in /requirements by @dependabot[bot] in https://github.com/geotribu/qchat/pull/127
+* Update installation instructions for QGIS dependencies by @Gustry in https://github.com/geotribu/qchat/pull/128
+* feat: add `/looping` slash command and effect by @gounux in https://github.com/geotribu/qchat/pull/129
+
+### Tooling 🔧
+
+* build(deps): bump dawidd6/action-download-artifact from 27 to 28 by @dependabot[bot] in https://github.com/geotribu/qchat/pull/123
+* ci: use qgis token rather than username and pwd during release by @gounux in https://github.com/geotribu/qchat/pull/121
+
+## New Contributors
+
+* @Gustry made their first contribution in https://github.com/geotribu/qchat/pull/128
+
 ## 1.8.2 - 2026-11-13
 
 ### Features and enhancements 🎉
