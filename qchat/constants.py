@@ -27,25 +27,27 @@ QCHAT_USER_AVATARS: dict[str, str] = {
 }
 
 # QChat cheatcodes
-CHEATCODE_DIZZY: str = "givemesomecheese"
-CHEATCODE_FLICK: str = "lookattheflickofqgis"
 CHEATCODE_IAMAROBOT: str = "iamarobot"
 CHEATCODE_10OCLOCK: str = "its10oclock"
 CHEATCODE_QGIS_PRO_LICENSE: str = "qgisprolicense"
-CHEATCODE_WIZZ: str = "wizz"
+CHEATCODE_DIZZY: str = "givemesomecheese"
+CHEATCODE_FLICK: str = "lookattheflickofqgis"
 CHEATCODE_VORTEX: str = "spaceandtime"
+CHEATCODE_LOOPING: str = "eagleoftheroad"
+CHEATCODE_WIZZ: str = "wizz"
 CHEATCODE_GEOTRIGPT: str = "vAIsectomy"
 CHEATCODE_NOTOKENS: str = "jeanclaude"
 CHEATCODE_GALETTE_SAUCISSE: str = "galette-saucisse"
 
 CHEATCODES = [
-    CHEATCODE_DIZZY,
-    CHEATCODE_FLICK,
     CHEATCODE_IAMAROBOT,
     CHEATCODE_10OCLOCK,
     CHEATCODE_QGIS_PRO_LICENSE,
-    CHEATCODE_WIZZ,
+    CHEATCODE_DIZZY,
+    CHEATCODE_FLICK,
     CHEATCODE_VORTEX,
+    CHEATCODE_LOOPING,
+    CHEATCODE_WIZZ,
     CHEATCODE_GEOTRIGPT,
     CHEATCODE_NOTOKENS,
     CHEATCODE_GALETTE_SAUCISSE,

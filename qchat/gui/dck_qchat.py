@@ -53,6 +53,7 @@ from qchat.constants import (
     CHEATCODE_GALETTE_SAUCISSE,
     CHEATCODE_GEOTRIGPT,
     CHEATCODE_IAMAROBOT,
+    CHEATCODE_LOOPING,
     CHEATCODE_NOTOKENS,
     CHEATCODE_QGIS_PRO_LICENSE,
     CHEATCODE_VORTEX,
@@ -78,6 +79,7 @@ from qchat.gui.effects import (
     galette_saucisse,
     geotrigpt,
     jeanclaude,
+    looping,
     vortex,
     wizz,
 )
@@ -1305,6 +1307,11 @@ Are you sure ?"""),
         # some galette-saucisses, or is it "galettes-saucisses" ?
         if text == CHEATCODE_GALETTE_SAUCISSE:
             galette_saucisse()
+            return True
+
+        # looping in QGIS, eagle of the road
+        if text == CHEATCODE_LOOPING:
+            looping()
             return True
 
         # QGIS pro license expiration message
