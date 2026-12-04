@@ -1,5 +1,5 @@
 import math
-import random
+import secrets
 from datetime import datetime, timedelta
 from typing import Tuple
 
@@ -47,12 +47,12 @@ def dizzy(
             return
 
         rect = initial_scene_rect.translated(
-            random.randint(-d, d), random.randint(-d, d)
+            secrets.randbelow(2 * d + 1) - d, secrets.randbelow(2 * d + 1) - d
         )
         canvas.setSceneRect(rect)
 
         matrix = QTransform()
-        matrix.rotate(random.randint(-r, r))
+        matrix.rotate(secrets.randbelow(2 * r + 1) - r)
         canvas.setTransform(matrix)
 
         canvas.refresh()
@@ -255,8 +255,8 @@ def wizz(
             return
 
         # Calculate random offset
-        offset_x = random.randint(-d, d)
-        offset_y = random.randint(-d, d)
+        offset_x = secrets.randbelow(2 * d + 1) - d
+        offset_y = secrets.randbelow(2 * d + 1) - d
 
         # Apply shake effect to main window
         main_window.move(original_pos.x() + offset_x, original_pos.y() + offset_y)

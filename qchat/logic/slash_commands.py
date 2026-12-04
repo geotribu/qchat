@@ -3,7 +3,7 @@
 Provides Discord-style slash commands for fun interactions and utilities.
 """
 
-import random
+import secrets
 from dataclasses import dataclass
 from typing import Callable, Optional
 
@@ -190,7 +190,7 @@ class SlashCommandHandler:
         :param args: unused
         :return: SlashCommandResult
         """
-        result = random.choice(["Heads", "Tails"])
+        result = secrets.choice(["Heads", "Tails"])
         emoji = "🪙"
         message = f"{emoji} {result}!"
         return SlashCommandResult(success=True, message_text=message)
@@ -230,7 +230,7 @@ class SlashCommandHandler:
             )
 
         # Roll
-        rolls = [random.randint(1, num_sides) for _ in range(num_dice)]
+        rolls = [secrets.randbelow(num_sides) + 1 for _ in range(num_dice)]
         total = sum(rolls)
 
         if num_dice == 1:
@@ -247,7 +247,7 @@ class SlashCommandHandler:
         :param args: the question (optional)
         :return: SlashCommandResult
         """
-        answer = random.choice(self.EIGHT_BALL_RESPONSES)
+        answer = secrets.choice(self.EIGHT_BALL_RESPONSES)
         emoji = "🎱"
         message = f"{emoji} {answer}"
         return SlashCommandResult(success=True, message_text=message)
