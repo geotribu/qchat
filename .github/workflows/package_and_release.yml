@@ -162,8 +162,7 @@ jobs:
       - name: Deploy plugin
         run: >-
           cp .bandit ${{ env.PROJECT_FOLDER }}/.bandit &&
-          qgis-plugin-ci \
-          release ${GITHUB_REF/refs\/tags\//} \
-          --asset-path ${{ env.PROJECT_FOLDER }}/.bandit
+          qgis-plugin-ci release ${GITHUB_REF/refs\/tags\//} \
+          --asset-path ${{ env.PROJECT_FOLDER }}/.bandit \
           --allow-uncommitted-changes \
           --qgis-token ${{ secrets.QGIS_TOKEN }}
