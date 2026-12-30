@@ -2,6 +2,10 @@
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## 1.9.1 - 2026-12-30
+
+* CICD release job fix by @gounux
+
 ## 1.9.0 - 2026-12-30
 
 ### Other Changes
