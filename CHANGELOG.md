@@ -4,8 +4,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## 1.9.0 - 2026-12-30
 
-## What's Changed
-
 ### Other Changes
 
 * tooling: configure and ship bandit with plugin archive by @gounux in https://github.com/geotribu/qchat/pull/131
@@ -13,8 +11,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 * feat: add cheatcodes by @gounux in https://github.com/geotribu/qchat/pull/133
 
 ## 1.8.3 - 2026-12-03
-
-## What's Changed
 
 ### Features and enhancements 🎉
 
