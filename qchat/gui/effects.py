@@ -1,14 +1,16 @@
 import math
 import secrets
+import time
 from datetime import datetime, timedelta
 from typing import Tuple
 
 import numpy as np
-from qgis.PyQt.QtCore import QTimer
-from qgis.PyQt.QtGui import QTransform
-from qgis.PyQt.QtWidgets import QMessageBox
+from qgis.PyQt.QtCore import QCoreApplication, QEventLoop, Qt, QTimer
+from qgis.PyQt.QtGui import QIcon, QTransform
+from qgis.PyQt.QtWidgets import QHBoxLayout, QLabel, QMessageBox, QWidget
 from qgis.utils import iface
 
+from qchat.__about__ import DIR_PLUGIN_ROOT
 from qchat.gui.dlg_geotrigpt import GeotriGPTDialog
 
 
@@ -292,3 +294,31 @@ def galette_saucisse() -> None:
         "The geopackages have just formed a trade union. Will the PostGIS databases join the movement? The shapefiles out there don't seem to be making much of an effort...\n\n"
         "Please save your data.",
     )
+
+
+def three_crocodiles() -> None:
+    """Freezes QGIS for 3 seconds, with one more crocodile each second."""
+    main_window = iface.mainWindow()
+    overlay = QWidget(main_window)
+    overlay.setStyleSheet("background: transparent;")
+    overlay.setGeometry(main_window.rect())
+    layout = QHBoxLayout(overlay)
+    layout.setAlignment(Qt.AlignmentFlag.AlignCenter)
+    overlay.show()
+
+    crocodile = QIcon(str(DIR_PLUGIN_ROOT / "resources/images/crocodile.svg"))
+    for _ in range(3):
+        label = QLabel(overlay)
+        label.setPixmap(crocodile.pixmap(256, 128))
+        layout.addWidget(label)
+        label.show()
+        layout.activate()
+        overlay.repaint()
+        # flush display only: no user input, no incoming QChat message
+        QCoreApplication.processEvents(
+            QEventLoop.ProcessEventsFlag.ExcludeUserInputEvents
+            | QEventLoop.ProcessEventsFlag.ExcludeSocketNotifiers
+        )
+        time.sleep(1)
+
+    overlay.deleteLater()

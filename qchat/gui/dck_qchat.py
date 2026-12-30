@@ -47,7 +47,9 @@ from qgis.PyQt.QtWidgets import (
 from qchat.__about__ import __title__
 from qchat.constants import (
     ADMIN_MESSAGES_NICKNAME,
+    CHEATCODE_3CROCODILES,
     CHEATCODE_10OCLOCK,
+    CHEATCODE_BOBLEBRICOLEUR,
     CHEATCODE_DIZZY,
     CHEATCODE_FLICK,
     CHEATCODE_GALETTE_SAUCISSE,
@@ -80,6 +82,7 @@ from qchat.gui.effects import (
     geotrigpt,
     jeanclaude,
     looping,
+    three_crocodiles,
     vortex,
     wizz,
 )
@@ -1314,6 +1317,11 @@ Are you sure ?"""),
             looping()
             return True
 
+        # 1 crocodile, 2 crocodiles, 3 crocodiles...
+        if text == CHEATCODE_3CROCODILES:
+            three_crocodiles()
+            return True
+
         # QGIS pro license expiration message
         if text == CHEATCODE_QGIS_PRO_LICENSE:
             self.log(
@@ -1329,7 +1337,11 @@ Are you sure ?"""),
             return True
         # play sounds
         if self.settings.play_sounds:
-            if text in [CHEATCODE_IAMAROBOT, CHEATCODE_10OCLOCK]:
+            if text in [
+                CHEATCODE_IAMAROBOT,
+                CHEATCODE_10OCLOCK,
+                CHEATCODE_BOBLEBRICOLEUR,
+            ]:
                 play_resource_sound(text, self.settings.sound_volume)
                 return True
         return False
