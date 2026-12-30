@@ -71,7 +71,9 @@ repos:
     hooks:
       - id: bandit
         files: ^qchat/.*\.py$
-        args: ["-c", ".bandit.yaml", "-ll"]
+        args:
+          - --ini=.bandit
+          - --quiet
 
 ci:
     autoupdate_schedule: quarterly

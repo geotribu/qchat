@@ -1,4 +1,4 @@
-import random
+import secrets
 import string
 from pathlib import Path
 
@@ -34,7 +34,7 @@ class GeotriGPTDialog(FORM_CLASS, QDialog):
             start = pos - diff
             chars = list(text)
             for i in range(start, pos):
-                chars[i] = random.choice(POOL)
+                chars[i] = secrets.choice(POOL)
             text = "".join(chars)
 
             self.lne_prompt.blockSignals(True)
