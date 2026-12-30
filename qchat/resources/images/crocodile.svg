@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128">
+  <!-- back scales -->
+  <path fill="#2e7d32" d="M46 62l10-18 10 16 10-22 11 18 10-22 11 20 10-20 11 22 10-18 11 24z"/>
+  <!-- legs -->
+  <path fill="#2e7d32" d="M72 84h20v28h-24zM132 84h20l4 28h-24z"/>
+  <!-- mouth, lower jaw, teeth, then tail, body and upper jaw -->
+  <path fill="#7f1d1d" d="M160 72h78l-8 22-70-10z"/>
+  <path fill="#388e3c" d="M150 78l86 14q8 2 6 8t-10 6h-62q-20 0-30-14z"/>
+  <path fill="#fff" d="M186 74l5 10 5-10zM203 74l5 10 5-10zM220 74l5 10 5-10z"/>
+  <path fill="#43a047" d="M6 98Q30 52 84 52h66q4-18 20-18 14 0 18 14l54 10q8 2 8 9t-8 9h-64q-8 0-12 8-8 14-26 14H76Q40 98 6 98z"/>
+  <!-- eye and nostril -->
+  <circle cx="170" cy="49" r="7" fill="#fff"/>
+  <circle cx="172" cy="49" r="3.5" fill="#1b1b1b"/>
+  <circle cx="239" cy="64" r="2.5" fill="#1b5e20"/>
+</svg>

@@ -47,6 +47,7 @@ from qgis.PyQt.QtWidgets import (
 from qchat.__about__ import __title__
 from qchat.constants import (
     ADMIN_MESSAGES_NICKNAME,
+    CHEATCODE_3CROCODILES,
     CHEATCODE_10OCLOCK,
     CHEATCODE_BOBLEBRICOLEUR,
     CHEATCODE_DIZZY,
@@ -81,6 +82,7 @@ from qchat.gui.effects import (
     geotrigpt,
     jeanclaude,
     looping,
+    three_crocodiles,
     vortex,
     wizz,
 )
@@ -1313,6 +1315,11 @@ Are you sure ?"""),
         # looping in QGIS, eagle of the road
         if text == CHEATCODE_LOOPING:
             looping()
+            return True
+
+        # 1 crocodile, 2 crocodiles, 3 crocodiles...
+        if text == CHEATCODE_3CROCODILES:
+            three_crocodiles()
             return True
 
         # QGIS pro license expiration message
